@@ -1,11 +1,11 @@
 {
-    "name": "phone_country_field",
-    "short_name": "phone field",
+    "name": "country_phone_kit",
+    "short_name": "phone kit",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Gallery for phone_country_field.",
+    "description": "Gallery for country_phone_kit.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

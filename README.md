@@ -32,11 +32,30 @@ Currencies.all;                                         // 153 currencies
 Currencies.forCountry('NP');                            // NPR · Nepalese rupee · Rs
 ```
 
+## Why this package?
+
+- **Real validation.** Numbers are checked against Google's libphonenumber
+  metadata for each country, not just counted. `1112223333` is the right
+  length for Nepal and still fails.
+- **Data first, widgets optional.** Everything is plain Dart: `Countries`,
+  `Currencies`, `PhoneNumber`. Use it in a backend, a form library or your own
+  UI. The widgets are there if you want them, not a requirement.
+- **Nothing to bundle.** Flags are emoji, so there are no image assets and
+  they scale and follow the theme.
+- **Shared dial codes handled.** `byDialCode('1')` gives you the US, Canada
+  and the Dominican Republic, and longest-prefix matching reads `+1876…` as
+  Jamaica and `+977…` as Nepal, never `+97`.
+- **Generated, checked data.** The country table is built by
+  `tool/generate_countries.dart`, which fails on any unmatched row instead of
+  shipping a country with missing fields.
+- **Themed and localisable.** The widgets read your `ThemeData`, and every
+  string can be replaced.
+
 ## Install
 
 ```yaml
 dependencies:
-  country_phone_kit: ^1.0.0
+  country_phone_kit: ^1.0.1
 ```
 
 ```dart
